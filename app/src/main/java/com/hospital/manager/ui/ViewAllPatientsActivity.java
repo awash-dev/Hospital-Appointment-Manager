@@ -65,7 +65,7 @@ public class ViewAllPatientsActivity extends AppCompatActivity implements View.O
             }
 
             ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                    android.R.layout.simple_list_item_1, items);
+                    R.layout.item_list, R.id.item_text, items);
             lvPatients.setAdapter(adapter);
         } catch (Exception e) {
             tvEmptyMessage.setText("Error loading patients: " + e.getMessage());

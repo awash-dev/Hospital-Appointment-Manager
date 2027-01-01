@@ -1,3 +1,6 @@
 out/
+bin/
 *.class
 compile_errors.txt
+.gradle/
+app/build/

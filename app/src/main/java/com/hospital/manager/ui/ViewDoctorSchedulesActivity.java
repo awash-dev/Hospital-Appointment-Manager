@@ -81,7 +81,7 @@ public class ViewDoctorSchedulesActivity extends AppCompatActivity implements Vi
                         + "-" + s.getEndTime() + " (" + (s.isAvailable() ? "Available" : "Booked") + ")";
             }
             ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                    android.R.layout.simple_list_item_1, items);
+                    R.layout.item_list, R.id.item_text, items);
             lvSchedules.setAdapter(adapter);
             tvResultMessage.setText("Found " + schedules.length + " schedule(s).");
             Toast.makeText(this, "Schedules loaded!", Toast.LENGTH_SHORT).show();

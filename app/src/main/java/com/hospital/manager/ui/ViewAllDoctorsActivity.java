@@ -64,7 +64,7 @@ public class ViewAllDoctorsActivity extends AppCompatActivity implements View.On
             }
 
             ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                    android.R.layout.simple_list_item_1, items);
+                    R.layout.item_list, R.id.item_text, items);
             lvDoctors.setAdapter(adapter);
         } catch (Exception e) {
             tvEmptyMessage.setText("Error loading doctors: " + e.getMessage());

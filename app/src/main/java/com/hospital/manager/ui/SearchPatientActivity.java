@@ -90,7 +90,7 @@ public class SearchPatientActivity extends AppCompatActivity implements View.OnC
         String[] items = {p.getId() + " - " + p.getName() + " (Age: " + p.getAge()
                 + ", " + p.getGender() + ")"};
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_list_item_1, items);
+                R.layout.item_list, R.id.item_text, items);
         lvResults.setAdapter(adapter);
         tvResultMessage.setText("Found 1 matching patient.");
     }
@@ -109,7 +109,7 @@ public class SearchPatientActivity extends AppCompatActivity implements View.OnC
                     + ", " + p.getGender() + ")";
         }
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_list_item_1, items);
+                R.layout.item_list, R.id.item_text, items);
         lvResults.setAdapter(adapter);
         tvResultMessage.setText("Found " + results.length + " matching patient(s).");
         Toast.makeText(this, "Search completed!", Toast.LENGTH_SHORT).show();

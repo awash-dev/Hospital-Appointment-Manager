@@ -94,7 +94,7 @@ public class SearchAppointmentActivity extends AppCompatActivity implements View
                 + (a.getPatient() != null ? a.getPatient().getName() : "N/A")
                 + " with Dr. " + (a.getDoctor() != null ? a.getDoctor().getName() : "N/A")};
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_list_item_1, items);
+                R.layout.item_list, R.id.item_text, items);
         lvResults.setAdapter(adapter);
         tvResultMessage.setText("Found 1 matching appointment.");
     }
@@ -114,7 +114,7 @@ public class SearchAppointmentActivity extends AppCompatActivity implements View
                     + " with Dr. " + (a.getDoctor() != null ? a.getDoctor().getName() : "N/A");
         }
         ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_list_item_1, items);
+                R.layout.item_list, R.id.item_text, items);
         lvResults.setAdapter(adapter);
         tvResultMessage.setText("Found " + results.length + " matching appointment(s).");
         Toast.makeText(this, "Search completed!", Toast.LENGTH_SHORT).show();

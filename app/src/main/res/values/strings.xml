@@ -2,6 +2,13 @@
 <resources>
     <string name="app_name">Hospital Appointment Manager</string>
 
+    <string name="main_about">Manage patients, doctors, schedules and appointments. Pick an action below to get started.</string>
+
+    <!-- Sections -->
+    <string name="section_people">People</string>
+    <string name="section_schedules">Schedules</string>
+    <string name="section_appointments">Appointments</string>
+
     <!-- Main Menu -->
     <string name="menu_register_patient">Register Patient</string>
     <string name="menu_register_doctor">Register Doctor</string>
