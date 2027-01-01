@@ -6,8 +6,6 @@ import service.HospitalService;
 import exception.HospitalException;
 
 import java.util.Scanner;
-import java.time.LocalDate;
-import java.time.LocalTime;
 
 /**
  * Main entry point for the Hospital Appointment Manager (Phase 5).
