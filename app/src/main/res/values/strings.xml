@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hospital Appointment Manager</string>
+
+    <!-- Main Menu -->
+    <string name="menu_register_patient">Register Patient</string>
+    <string name="menu_register_doctor">Register Doctor</string>
+    <string name="menu_add_schedule">Add Doctor Schedule</string>
+    <string name="menu_view_all_patients">View All Patients</string>
+    <string name="menu_view_all_doctors">View All Doctors</string>
+    <string name="menu_search_patient">Search Patient</string>
+    <string name="menu_search_doctor">Search Doctor</string>
+    <string name="menu_view_doctor_schedules">View Doctor Schedules</string>
+    <string name="menu_book_appointment">Book Appointment</string>
+    <string name="menu_cancel_appointment">Cancel Appointment</string>
+    <string name="menu_reschedule_appointment">Reschedule Appointment</string>
+    <string name="menu_view_all_appointments">View All Appointments</string>
+    <string name="menu_search_appointment">Search Appointment</string>
+
+    <!-- Common -->
+    <string name="back_to_main">Back to Main Menu</string>
+    <string name="submit">Submit</string>
+    <string name="search">Search</string>
+    <string name="view">View</string>
+    <string name="register">Register</string>
+    <string name="book">Book</string>
+    <string name="cancel">Cancel</string>
+    <string name="reschedule">Reschedule</string>
+
+    <!-- Register Patient -->
+    <string name="label_patient_id">Patient ID</string>
+    <string name="label_patient_name">Name</string>
+    <string name="label_patient_phone">Phone</string>
+    <string name="label_patient_age">Age</string>
+    <string name="label_patient_gender">Gender</string>
+    <string name="label_patient_history">Medical History</string>
+    <string name="hint_patient_id">e.g. P001</string>
+    <string name="hint_patient_name">e.g. Alice Kamau</string>
+    <string name="hint_patient_phone">e.g. 0712345678</string>
+    <string name="hint_patient_age">e.g. 28</string>
+    <string name="hint_patient_gender">e.g. Female</string>
+    <string name="hint_patient_history">e.g. None</string>
+
+    <!-- Register Doctor -->
+    <string name="label_doctor_id">Doctor ID</string>
+    <string name="label_doctor_name">Name</string>
+    <string name="label_doctor_phone">Phone</string>
+    <string name="label_doctor_specialization">Specialization</string>
+    <string name="label_doctor_qualification">Qualification</string>
+    <string name="label_doctor_experience">Experience (years)</string>
+    <string name="hint_doctor_id">e.g. D001</string>
+    <string name="hint_doctor_name">e.g. Dr. James Mwangi</string>
+    <string name="hint_doctor_phone">e.g. 0711111111</string>
+    <string name="hint_doctor_specialization">e.g. Cardiologist</string>
+    <string name="hint_doctor_qualification">e.g. MBBS, MD</string>
+    <string name="hint_doctor_experience">e.g. 10</string>
+
+    <!-- Add Schedule -->
+    <string name="label_schedule_id">Schedule ID</string>
+    <string name="label_schedule_doctor_id">Doctor ID</string>
+    <string name="label_schedule_date">Date (yyyy-MM-dd)</string>
+    <string name="label_schedule_start_time">Start Time (HH:mm)</string>
+    <string name="label_schedule_end_time">End Time (HH:mm)</string>
+    <string name="hint_schedule_id">e.g. S001</string>
+    <string name="hint_schedule_doctor_id">e.g. D001</string>
+    <string name="hint_schedule_date">e.g. 2027-01-10</string>
+    <string name="hint_schedule_start_time">e.g. 09:00</string>
+    <string name="hint_schedule_end_time">e.g. 10:00</string>
+
+    <!-- Book Appointment -->
+    <string name="label_appointment_id">Appointment ID</string>
+    <string name="label_book_patient_id">Patient ID</string>
+    <string name="label_book_doctor_id">Doctor ID</string>
+    <string name="label_book_schedule_id">Schedule ID</string>
+    <string name="hint_appointment_id">e.g. A001</string>
+    <string name="hint_book_patient_id">e.g. P001</string>
+    <string name="hint_book_doctor_id">e.g. D001</string>
+    <string name="hint_book_schedule_id">e.g. S001</string>
+
+    <!-- Cancel Appointment -->
+    <string name="label_cancel_appointment_id">Appointment ID</string>
+    <string name="hint_cancel_appointment_id">e.g. A001</string>
+
+    <!-- Reschedule Appointment -->
+    <string name="label_new_schedule_id">New Schedule ID</string>
+    <string name="hint_new_schedule_id">e.g. S002</string>
+
+    <!-- Search -->
+    <string name="label_search_keyword">Search Keyword</string>
+    <string name="hint_search_keyword">Enter search term...</string>
+    <string name="radio_search_by_id">By ID</string>
+    <string name="radio_search_by_name">By Name</string>
+    <string name="radio_search_by_specialization">By Specialization</string>
+    <string name="radio_search_by_patient">By Patient ID</string>
+    <string name="radio_search_by_doctor">By Doctor ID</string>
+
+    <!-- Results -->
+    <string name="results_header">Results</string>
+    <string name="no_results">No results found.</string>
+    <string name="empty_list">No records available.</string>
+</resources>

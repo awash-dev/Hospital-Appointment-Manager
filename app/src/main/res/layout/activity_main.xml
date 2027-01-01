@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:spacing="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_primary"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btn_register_patient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_register_patient" />
+
+        <Button
+            android:id="@+id/btn_register_doctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_register_doctor" />
+
+        <Button
+            android:id="@+id/btn_add_schedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_add_schedule" />
+
+        <Button
+            android:id="@+id/btn_view_all_patients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_view_all_patients" />
+
+        <Button
+            android:id="@+id/btn_view_all_doctors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_view_all_doctors" />
+
+        <Button
+            android:id="@+id/btn_search_patient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_search_patient" />
+
+        <Button
+            android:id="@+id/btn_search_doctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_search_doctor" />
+
+        <Button
+            android:id="@+id/btn_view_doctor_schedules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_view_doctor_schedules" />
+
+        <Button
+            android:id="@+id/btn_book_appointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_book_appointment" />
+
+        <Button
+            android:id="@+id/btn_cancel_appointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_cancel_appointment" />
+
+        <Button
+            android:id="@+id/btn_reschedule_appointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_reschedule_appointment" />
+
+        <Button
+            android:id="@+id/btn_view_all_appointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_view_all_appointments" />
+
+        <Button
+            android:id="@+id/btn_search_appointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_search_appointment" />
+
+    </LinearLayout>
+</ScrollView>
